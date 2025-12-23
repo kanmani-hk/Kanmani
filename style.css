@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Verdana, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    width: 100%;
+
+
+    nav {
+        position: fixed;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90.7%;
+        background: #fff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 12px 20px;
+        z-index: 1000;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+}
+
+.head {
+    color: #0074da;
+    font-size: 24px;
+}
+
+
+
+.f1 {
+    color: #0074da;
+    font-size: 32px;
+    text-align: center;
+}
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: white;
+    background: #0074da;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+
+.txt {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    font-size: 48px;
+    font-weight: bold;
+    color: #000000;
+    padding: 10px 30px;
+    letter-spacing: 1px;
+    text-align: center;
+    transform: translate(-50%, -50%);
+
+    span {
+        color: #eee;
+        padding: 20px 20px;
+        background: rgba(0, 0, 0, 0.5);
+
+    }
+}
+
+
+.bg {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    display: block;
+    margin-top: 90px;
+    max-width: 92%;
+    margin: auto;
+    padding: 10px 10px;
+    scroll-margin-top: 100px;
+}
+
+
+section {
+    width: 92%;
+    margin: auto;
+    padding: 10px 10px;
+    scroll-margin-top: 100px;
+}
+
+h2 {
+    margin-bottom: 25px;
+    text-align: first;
+    line-height: 1.2;
+    color: #000000;
+}
+
+h1 {
+    color: #0074da;
+    text-align: center;
+}
+
+p {
+    margin-bottom: 25px;
+}
+
+
+.pic,
+.pic2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.pic div,
+.pic2 div {
+    position: relative;
+    width: 100%;
+}
+
+.pic img,
+.pic2 img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.pic p,
+.pic2 p {
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 8px 12px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    font-size: 14px;
+}
+
+.para {
+    max-width: 1400px;
+    margin: 0 0 40px 0;
+    text-align: left;
+}
+
+
+
+.architect {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.architect img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.architect h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    text-align: first;
+}
+
+.architect aside {
+    display: block;
+    font-size: 14px;
+    text-align: first;
+    margin-bottom: 10px;
+}
+
+.architect button {
+    width: 100%;
+    padding: 10px;
+    background: #eee;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+#contacts input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.btn {
+    background: black;
+    color: white;
+    padding: 12px;
+    border-radius: 5px;
+    width: auto;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+.im {
+    width: 92%;
+    overflow: hidden;
+    margin-top: 40px;
+    height: 60vh;
+    max-width: 1400px;
+    margin: auto;
+    padding: 10px 10px;
+    scroll-margin-top: 100px;
+}
+
+.im img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .f1 {
+        font-size: 24px;
+    }
+
+    .architect,
+    .pic,
+    .pic2 {
+        grid-template-columns: 1fr;
+    }
+
+    #contacts input,
+    .btn {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .bg {
+        height: 50vh;
+    }
+
+    .im {
+        height: 40vh;
+    }
+}
